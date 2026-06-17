@@ -1,0 +1,12 @@
+# Open Source Discovery Agent — example configuration
+# Copy to ~/.config/osdiscover/config.yaml
+
+# GitHub personal access token (optional, increases rate limits)
+# github_token: ghp_xxxxxxxxxxxx
+
+github_api_url: https://api.github.com
+pypi_api_url: https://pypi.org/pypi
+request_timeout: 30.0
+max_concurrent_requests: 5
+default_max_results: 20
+user_agent: opensource-discovery-agent/1.0
